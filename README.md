@@ -1,4 +1,4 @@
-# Pandas notes
+# 🐼 Pandas notes
 
 ## What is Pandas?
 
