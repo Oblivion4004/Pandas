@@ -1,5 +1,9 @@
 # 🐼 Pandas notes
 
+[Get data](#getting-data) · [Attributes & functions](#attributes-and-functions) · [Filter & sort](#selecting-filtering-and-sorting) · [Clean](#cleaning-and-creating-columns) · [Plot](#comparing-and-plotting) · [Export](#exporting)
+
+---
+
 ## What is Pandas?
 
 Pandas is a Python library for working with data in tables. It helps us clean messy datasets, keep the information relevant to our question and make the results easier to read.
@@ -57,9 +61,12 @@ An **attribute** gives us information about an object. A **function** performs a
 | Keep cars above 100,000 km | `cs[cs["Odometer (KM)"] > 100000]` |
 | Sort by mileage, highest first | `cs.sort_values("Odometer (KM)", ascending=False)` |
 
-**Filtering** chooses which rows to keep. **Sorting** changes their order.
+> [!TIP]
+> **Filtering** chooses which rows to keep. **Sorting** changes their order.
+>
+> Use `==` to compare values and `=` to assign a value.
 
-Use `==` to compare values and `=` to assign a value. For several makes, use `cs[cs["Make"].isin(["Toyota", "Honda"])]`.
+For several makes, use `cs[cs["Make"].isin(["Toyota", "Honda"])]`.
 
 **My notes**
 
@@ -114,6 +121,8 @@ cs.to_csv("exported-car-sales.csv", index=False)
 
 Use `index=False` to leave row labels out of the CSV.
 
-## My notes
+---
+
+## 📝 My notes
 
 -
